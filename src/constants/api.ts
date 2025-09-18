@@ -35,7 +35,7 @@
  * - '/api/chat_06_history_optimistic' - Chat API รุ่น 6 ประวัติแบบ optimistic
  * - '/api/chat_06_history_optimize' - Chat API รุ่น 6 ประวัติแบบ optimize
  */
-export const API_BASE = '/api/chat_07_tool_calling_postgres'
+export const API_BASE = '/api/chat_09_rag_tool_calling'
 
 /**
  * Base API endpoint สำหรับ Session operations
@@ -46,7 +46,7 @@ export const API_BASE = '/api/chat_07_tool_calling_postgres'
  * - '/api/chat_06_history_optimistic/session' - Session API สำหรับ chat_06_history_optimistic
  * - '/api/chat_06_history_optimize/session' - Session API สำหรับ chat_06_history_optimize
  */
-export const API_BASE_SESSION = '/api/chat_07_tool_calling_postgres/session'
+export const API_BASE_SESSION = '/api/chat_09_rag_tool_calling/session'
 
 // ===============================================
 // Helper Functions - ฟังก์ชันช่วยเหลือ
